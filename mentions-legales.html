@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales | ATOS DSP</title>
+  <meta name="description" content="Mentions légales du site ATOS DSP.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html" aria-label="ATOS DSP, accueil"><img src="assets/img/logo-atos.png" alt="ATOS, débosselage sans peinture"></a>
+    <button class="menu-mobile" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <a href="equipe.html">L'équipe</a>
+      <a href="zone-intervention.html">Zone d'intervention</a>
+      <a class="bouton" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bandeau">
+    <div class="conteneur">
+      <p class="surtitre">Informations</p>
+      <h1>Mentions légales</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="conteneur legal">
+      <h2>Éditeur du site</h2>
+      <dl>
+        <dt>Dénomination</dt><dd>ATOS (nom commercial : ATOS DSP)</dd>
+        <dt>Forme juridique</dt><dd>Société par actions simplifiée (SAS)</dd>
+        <dt>Capital social</dt><dd class="a-completer">À compléter</dd>
+        <dt>SIREN</dt><dd>952 809 705</dd>
+        <dt>SIRET</dt><dd>952 809 705 00017</dd>
+        <dt>Siège social</dt><dd>60 rue François-Ier, 75008 Paris</dd>
+        <dt>E-mail</dt><dd><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></dd>
+        <dt>Directeur de la publication</dt><dd class="a-completer">À compléter</dd>
+      </dl>
+
+      <h2>Hébergement</h2>
+      <dl>
+        <dt>Hébergeur</dt><dd>GitHub, Inc. (service GitHub Pages)</dd>
+        <dt>Adresse</dt><dd>88 Colton Street, San Francisco, CA 94107, États-Unis</dd>
+        <dt>Site</dt><dd><a href="https://github.com">github.com</a></dd>
+      </dl>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>L’ensemble des contenus de ce site (textes, logo, photographies, mise en page) est la propriété d’ATOS, sauf mention contraire. Toute reproduction ou utilisation sans autorisation préalable est interdite.</p>
+
+      <h2>Données personnelles</h2>
+      <p>Ce site ne comporte aucun formulaire et ne collecte aucune donnée personnelle. Les informations que vous nous transmettez par e-mail sont utilisées uniquement pour répondre à votre demande. Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à l’adresse ci-dessus.</p>
+
+      <h2>Cookies</h2>
+      <p>Ce site n’utilise pas de cookies de mesure d’audience ni de cookies publicitaires. Les polices de caractères sont hébergées directement sur le site, sans appel à un service tiers.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="grille">
+      <div>
+        <img src="assets/img/logo-atos.png" alt="ATOS DSP">
+        <p>Débosselage sans peinture pour les professionnels de l’automobile.<br>La précision du geste. L’exigence du résultat.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="savoir-faire.html">Savoir-faire</a></li>
+          <li><a href="equipe.html">L'équipe</a></li>
+          <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></li>
+          <li>Horaires : 9h–12h et 14h–18h</li>
+          <li>60 rue François-Ier, 75008 Paris</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© 2026 ATOS SAS · SIREN 952 809 705</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const bouton = document.querySelector('.menu-mobile');
+  const nav = document.querySelector('.nav');
+  bouton.addEventListener('click', () => {
+    const ouvert = nav.classList.toggle('ouvert');
+    bouton.setAttribute('aria-expanded', ouvert);
+  });
+</script>
+</body>
+</html>

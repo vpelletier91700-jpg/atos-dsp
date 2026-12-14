@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zone d'intervention | ATOS DSP, partout en France métropolitaine</title>
+  <meta name="description" content="ATOS DSP intervient sur toute la France métropolitaine (hors Corse) pour le débosselage sans peinture après grêle, avec une mobilisation sous 24 à 72 h.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html" aria-label="ATOS DSP, accueil"><img src="assets/img/logo-atos.png" alt="ATOS, débosselage sans peinture"></a>
+    <button class="menu-mobile" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <a href="equipe.html">L'équipe</a>
+      <a href="zone-intervention.html" aria-current="page">Zone d'intervention</a>
+      <a class="bouton" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bandeau">
+    <div class="conteneur">
+      <p class="surtitre">Zone d'intervention</p>
+      <h1>Partout en <span class="texte-or">France métropolitaine.</span></h1>
+      <p>Où que survienne l’épisode de grêle, nous nous déplaçons auprès des professionnels sur l’ensemble du territoire métropolitain, hors Corse.</p>
+    </div>
+  </section>
+
+  <section class="chiffres" aria-label="Couverture">
+    <div class="conteneur">
+      <div class="chiffre"><strong class="texte-or">France</strong><span>métropolitaine, hors Corse</span></div>
+      <div class="chiffre"><strong class="texte-or">24–72 h</strong><span>délai de mobilisation après grêle</span></div>
+      <div class="chiffre"><strong class="texte-or">10</strong><span>techniciens environ</span></div>
+      <div class="chiffre"><strong class="texte-or">B2B</strong><span>exclusivement professionnels</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="conteneur deux-colonnes">
+      <div>
+        <p class="surtitre">Couverture nationale</p>
+        <h2>Nous venons <span class="texte-or">à vous</span></h2>
+        <p>Les épisodes de grêle ne préviennent pas et peuvent toucher n’importe quelle région. Notre organisation nous permet de déployer une équipe là où se trouvent vos véhicules.</p>
+        <p>Concessions, groupes automobiles, garages indépendants et carrosseries : nous adaptons chaque opération à votre site et au volume de véhicules à traiter.</p>
+        <ul class="liste-or">
+          <li>Intervention sur toute la France métropolitaine</li>
+          <li>Mobilisation sous 24 à 72 heures</li>
+          <li>Hors Corse</li>
+        </ul>
+      </div>
+      <div class="photo-cadre">
+        <img src="assets/img/atelier.jpg" alt="Véhicules pris en charge par ATOS dans un atelier" width="1536" height="1152" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="appel">
+    <div class="conteneur">
+      <p class="surtitre">Votre site est touché ?</p>
+      <h2>Indiquez-nous <span class="texte-or">où intervenir</span></h2>
+      <p>Précisez la localisation et le nombre de véhicules concernés : nous revenons vers vous rapidement.</p>
+      <a class="bouton" href="contact.html">Prendre contact</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="grille">
+      <div>
+        <img src="assets/img/logo-atos.png" alt="ATOS DSP">
+        <p>Débosselage sans peinture pour les professionnels de l’automobile.<br>La précision du geste. L’exigence du résultat.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="savoir-faire.html">Savoir-faire</a></li>
+          <li><a href="equipe.html">L'équipe</a></li>
+          <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></li>
+          <li>Horaires : 9h–12h et 14h–18h</li>
+          <li>60 rue François-Ier, 75008 Paris</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© 2026 ATOS SAS · SIREN 952 809 705</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const bouton = document.querySelector('.menu-mobile');
+  const nav = document.querySelector('.nav');
+  bouton.addEventListener('click', () => {
+    const ouvert = nav.classList.toggle('ouvert');
+    bouton.setAttribute('aria-expanded', ouvert);
+  });
+</script>
+</body>
+</html>

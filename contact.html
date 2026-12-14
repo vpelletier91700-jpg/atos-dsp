@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | ATOS DSP</title>
+  <meta name="description" content="Contactez ATOS DSP pour vos besoins en débosselage sans peinture après grêle. Prestations réservées aux professionnels de l’automobile.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html" aria-label="ATOS DSP, accueil"><img src="assets/img/logo-atos.png" alt="ATOS, débosselage sans peinture"></a>
+    <button class="menu-mobile" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <a href="equipe.html">L'équipe</a>
+      <a href="zone-intervention.html">Zone d'intervention</a>
+      <a class="bouton" href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bandeau">
+    <div class="conteneur">
+      <p class="surtitre">Contact</p>
+      <h1>Parlons de votre <span class="texte-or">besoin.</span></h1>
+      <p>Épisode de grêle, besoin ponctuel ou partenariat récurrent : écrivez-nous, nous vous répondons rapidement. Prestations réservées aux professionnels.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="conteneur">
+      <div class="contact-grille">
+        <div class="contact-carte">
+          <span class="label">E-mail</span>
+          <p><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></p>
+        </div>
+        <!-- Téléphone : à ajouter dès que le numéro professionnel est disponible -->
+        <div class="contact-carte">
+          <span class="label">Horaires</span>
+          <p>9h–12h</p>
+          <p>14h–18h</p>
+        </div>
+        <div class="contact-carte">
+          <span class="label">Siège social</span>
+          <p>ATOS SAS</p>
+          <p>60 rue François-Ier<br>75008 Paris</p>
+        </div>
+      </div>
+      <p style="margin-top:56px"><a class="bouton" href="mailto:atos.guillaume@gmail.com?subject=Demande%20d%27intervention%20DSP">Nous écrire</a></p>
+    </div>
+  </section>
+
+  <section class="section section-sombre">
+    <div class="conteneur deux-colonnes">
+      <div>
+        <p class="surtitre">Pour gagner du temps</p>
+        <h2>Les informations <span class="texte-or">utiles à votre demande</span></h2>
+      </div>
+      <div>
+        <ul class="liste-or" style="margin-top:0">
+          <li>Le nom de votre établissement et vos coordonnées</li>
+          <li>La localisation des véhicules</li>
+          <li>Le nombre approximatif de véhicules touchés</li>
+          <li>La date de l’épisode de grêle, le cas échéant</li>
+          <li>Quelques photos des dommages, si possible</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="grille">
+      <div>
+        <img src="assets/img/logo-atos.png" alt="ATOS DSP">
+        <p>Débosselage sans peinture pour les professionnels de l’automobile.<br>La précision du geste. L’exigence du résultat.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="savoir-faire.html">Savoir-faire</a></li>
+          <li><a href="equipe.html">L'équipe</a></li>
+          <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></li>
+          <li>Horaires : 9h–12h et 14h–18h</li>
+          <li>60 rue François-Ier, 75008 Paris</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© 2026 ATOS SAS · SIREN 952 809 705</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const bouton = document.querySelector('.menu-mobile');
+  const nav = document.querySelector('.nav');
+  bouton.addEventListener('click', () => {
+    const ouvert = nav.classList.toggle('ouvert');
+    bouton.setAttribute('aria-expanded', ouvert);
+  });
+</script>
+</body>
+</html>

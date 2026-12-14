@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'équipe | ATOS DSP</title>
+  <meta name="description" content="ATOS DSP repose sur deux entrepreneurs aux compétences complémentaires et un réseau d’environ 10 techniciens spécialisés en débosselage sans peinture.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html" aria-label="ATOS DSP, accueil"><img src="assets/img/logo-atos.png" alt="ATOS, débosselage sans peinture"></a>
+    <button class="menu-mobile" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="savoir-faire.html">Savoir-faire</a>
+      <a href="equipe.html" aria-current="page">L'équipe</a>
+      <a href="zone-intervention.html">Zone d'intervention</a>
+      <a class="bouton" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bandeau">
+    <div class="conteneur">
+      <p class="surtitre">L'équipe</p>
+      <h1>Deux expertises, <span class="texte-or">une même exigence.</span></h1>
+      <p>ATOS repose sur l’association de deux entrepreneurs aux compétences complémentaires, entourés d’un réseau de techniciens spécialisés.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="conteneur">
+      <p class="surtitre">Les dirigeants</p>
+      <h2>Une association complémentaire</h2>
+      <p class="intro">Cette complémentarité associe maîtrise opérationnelle, expertise automobile et capacité à organiser des opérations de réparation à grande échelle.</p>
+      <div class="duo">
+        <article class="profil">
+          <div class="initiale texte-or">01</div>
+          <h3>Commerce, organisation et logistique</h3>
+          <p>Une expertise commerciale, organisationnelle et logistique développée dans le secteur automobile.</p>
+          <ul><li>Relation professionnels</li><li>Organisation</li><li>Logistique</li></ul>
+        </article>
+        <article class="profil">
+          <div class="initiale texte-or">02</div>
+          <h3>Technique et entrepreneuriat</h3>
+          <p>Une solide expérience technique et entrepreneuriale acquise au fil de près de 30 années dans l’automobile.</p>
+          <p>Carrosserie-peinture, mécanique et gestion d’activités de location de véhicules.</p>
+          <ul><li>Carrosserie-peinture</li><li>Mécanique</li><li>Location de véhicules</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sombre">
+    <div class="conteneur deux-colonnes">
+      <div>
+        <p class="surtitre">Le réseau</p>
+        <h2>Des techniciens <span class="texte-or">mobilisables rapidement</span></h2>
+        <p>ATOS s’appuie sur un réseau d’environ 10 techniciens spécialisés et expérimentés en débosselage sans peinture.</p>
+        <p>Après un épisode de grêle, ce réseau peut être mobilisé sous 24 à 72 heures pour absorber des volumes importants de véhicules.</p>
+      </div>
+      <div class="photo-cadre">
+        <img src="assets/img/atelier.jpg" alt="Techniciens ATOS en intervention dans un atelier" width="1536" height="1152" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="appel">
+    <div class="conteneur">
+      <p class="surtitre">Travaillons ensemble</p>
+      <h2>Construisons un <span class="texte-or">partenariat durable</span></h2>
+      <p>Nous accompagnons les professionnels en période de grêle comme le reste de l’année.</p>
+      <a class="bouton" href="contact.html">Prendre contact</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="grille">
+      <div>
+        <img src="assets/img/logo-atos.png" alt="ATOS DSP">
+        <p>Débosselage sans peinture pour les professionnels de l’automobile.<br>La précision du geste. L’exigence du résultat.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="savoir-faire.html">Savoir-faire</a></li>
+          <li><a href="equipe.html">L'équipe</a></li>
+          <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:atos.guillaume@gmail.com">atos.guillaume@gmail.com</a></li>
+          <li>Horaires : 9h–12h et 14h–18h</li>
+          <li>60 rue François-Ier, 75008 Paris</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bas">
+      <span>© 2026 ATOS SAS · SIREN 952 809 705</span>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const bouton = document.querySelector('.menu-mobile');
+  const nav = document.querySelector('.nav');
+  bouton.addEventListener('click', () => {
+    const ouvert = nav.classList.toggle('ouvert');
+    bouton.setAttribute('aria-expanded', ouvert);
+  });
+</script>
+</body>
+</html>
